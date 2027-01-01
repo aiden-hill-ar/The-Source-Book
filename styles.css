@@ -142,7 +142,7 @@ button.active {
     border: 2px solid oklch(from var(--blue-4) l c h / 1);
 }
 
-/* ---------------------------------- page ---------------------------------- */
+/* Page */
 
 .page {
     position: relative;
@@ -156,7 +156,7 @@ button.active {
     z-index: 1;
 }
 
-/* --------------------------------- header --------------------------------- */
+/* Header */
 
 header {
     display: flex;
@@ -178,7 +178,7 @@ input {
     background-color: var(--gray-1);
 }
 
-/* ----------------------------------- highlight-bar ---------------------------------- */
+/* Highlight Bar */
 
 .highlight-bar {
     position: relative;
@@ -199,7 +199,7 @@ input {
     transform: translateX(-2rem);
 }
 
-/* --------------------------------- content -------------------------------- */
+/* Content */
 
 .content {
     display: flex;
@@ -225,7 +225,7 @@ li {
     font-weight: var(--bold);
 }
 
-/* --------------------------------- footer --------------------------------- */
+/* Footer */
 
 footer {
     display: flex;
@@ -245,7 +245,7 @@ footer a::after {
     background-color: var(--gray-4);
 }
 
-/* ---------------------------------- media --------------------------------- */
+/* Media */
 
 @media screen and (width <= 460px) {
     html {

@@ -15,7 +15,7 @@ while (highlightBarText.getBoundingClientRect().width < 1000) {
     availableSourceNames.splice(name, 1);
 };
 
-/* ------------------------------- link hover ------------------------------- */
+// Link Hover
 
 const links = Array.from(doc.querySelectorAll("a"));
 let clientX;
